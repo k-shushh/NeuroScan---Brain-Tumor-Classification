@@ -1,0 +1,17 @@
+# Model file (too large for GitHub)
+models/bestmodel.h5
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+braintumor/
+env/
+data/
+archive/
+
+# OS files
+.DS_Store
+Thumbs.db
